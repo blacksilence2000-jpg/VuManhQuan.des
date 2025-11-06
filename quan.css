@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #d1579a;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background: url(../../../Downloads/Perfect-Reflection-of-the-Cherry-Blossom-Tree-Takato-Castle-Park-Nagano.jpg);
+    background-size: cover;
+    background-repeat: no-repeat; 
+    background-position: center;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(107, 100, 100, 0.5); /* Adjust darkness here */
+    z-index: -1;
+}
+
+.header {
+    text-align: center;
+    border-bottom: 5px solid #ec76b7;
+    background: url(https://preview.redd.it/cherry-blossom-samurai-3840x2160-v0-lgmgfn2155h91.png?width=1080&crop=smart&auto=webp&s=5dd2bb07c692fb767abd4b1bbb2f79b1ca3ae3fc);
+    background-size: cover;
+    background-repeat: no-repeat; 
+    background-position: center;
+    padding: 75px 30px;
+}
+
+.header h1 {
+    font-size: 36px;
+    margin: 10px 0;
+    color: #d460a0;
+}
+
+.header strong {
+    font-size: 20px;
+    color: #d460a0;
+    display: block;
+}
+
+.header p {
+    font-size: 16px;
+    background-color: rgba(255, 255, 255, 0.75);
+    color: #d460a0;
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-top: 10px;
+}
+
+div {
+    background: white;
+    margin: 20px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #ec76b7;
+    font-size: 28px;
+    border-bottom: 2px solid #ec76b7;
+    padding-bottom: 5px;
+}
+
+h4 {
+    color: #ffffff;
+    font-size: 28px;
+    padding-bottom: 5px;
+}
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+}
+
+.skills-list li {
+    display: inline-block;
+    background-color: #ec76b7;
+    color: white;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.project {
+    margin: 20px 0;
+    padding: 25px;
+    background-color: #fff7f3;
+    border-left: 5px solid #ec76b7;
+}
+
+.project h3 {
+    color: #ec76b7;
+}
+
+.project ul {
+    margin-left: 20px;
+}
+
+.experience-item, .education-item {
+    margin: 20px 0;
+    padding: 20px;
+    background-color: #fff7f3;
+    border-left: 5px solid #ec76b7;
+}
+
+.certifications ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.certifications li {
+    font-size: 18px;
+    padding: 5px 0;
+}
+
+.contact {
+    text-align: center;
+    background-color: #ec76b7;
+    color: white;
+    padding: 30px;
+}
+
+.contact a {
+    color: white;
+    text-decoration: underline;
+}
+
+.contact a:hover {
+    text-decoration: none;
+    opacity: 0.8;
+}
